@@ -1,0 +1,14 @@
+# Web UI
+streamlit
+
+# Vector database & embeddings
+chromadb
+
+# Gemini API
+google-genai
+
+# Environment variables (.env)
+python-dotenv
+
+# Optional PDF schema/data export (src/db/export_pdf.py)
+reportlab
